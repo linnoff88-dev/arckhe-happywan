@@ -13,7 +13,7 @@ Solicitud → referencias propias → prueba corta → revisión → clip final 
 Usa Python 3 y un navegador moderno. El kit y la ficha funcionan de forma local sin cuenta. Para generar un clip necesitas acceso al proveedor elegido. Consulta los costos en [PESQUISA.md](PESQUISA.md).
 
 ```sh
-git clone https://github.com/inematds/happywan.git
+git clone https://github.com/linnoff88-dev/arckhe-happywan.git
 cd happywan
 python3 -m http.server 8000 --bind 127.0.0.1
 ```

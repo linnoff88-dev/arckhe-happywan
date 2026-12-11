@@ -1,6 +1,6 @@
 # HappyWan — vídeo com IA gastando pouco
 
-[![HappyWan — vídeo com IA gastando pouco](guia/assets/banner.jpg)](https://inematds.github.io/happywan/guia/)
+[![HappyWan — vídeo com IA gastando pouco](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-happywan/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,9 +17,9 @@ O kit não gera vídeo nem pede chave. A geração acontece no site que você es
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/happywan/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-happywan/guia/**
 
-- [Guia](https://inematds.github.io/happywan/guia/) e [calculadora](https://inematds.github.io/happywan/kit/)
+- [Guia](https://linnoff88-dev.github.io/arckhe-happywan/guia/) e [calculadora](https://linnoff88-dev.github.io/arckhe-happywan/kit/)
 - [Pesquisa com fontes e preços](PESQUISA.md)
 - [Playbook](PLAYBOOK.md), [seis prompts](exemplos/PROMPTS.md) e [ficha de avaliação](exemplos/avaliacao.csv)
 
@@ -33,7 +33,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/happywan/g
 ## Instalação técnica
 
 ```sh
-git clone https://github.com/inematds/happywan.git
+git clone https://github.com/linnoff88-dev/arckhe-happywan.git
 cd happywan
 python3 -m http.server 8000 --bind 127.0.0.1
 ```

@@ -1,6 +1,6 @@
 # A Melhor IA de Vídeo — HappyWan
 
-Pesquisa INEMA, 9 de dezembro de 2026. A manchete abre uma pergunta prática. Em dezembro, HappyWan foi o primeiro no painel do Higgsfield. Num ensaio da Renoise, foi o segundo no geral e o primeiro com vídeo de entrada. Seu melhor argumento hoje é a combinação de duração, referências e edição. Nenhuma dessas amostras estabelece um vencedor universal.
+Pesquisa ARCKHÉ AI, 9 de dezembro de 2026. A manchete abre uma pergunta prática. Em dezembro, HappyWan foi o primeiro no painel do Higgsfield. Num ensaio da Renoise, foi o segundo no geral e o primeiro com vídeo de entrada. Seu melhor argumento hoje é a combinação de duração, referências e edição. Nenhuma dessas amostras estabelece um vencedor universal.
 
 ## Produto e acesso
 

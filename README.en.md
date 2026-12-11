@@ -1,6 +1,6 @@
 # HappyWan — AI video on a budget
 
-[![HappyWan — AI video on a budget](guia/assets/banner-en.jpg)](https://inematds.github.io/happywan/guia/en/)
+[![HappyWan — AI video on a budget](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-happywan/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -17,9 +17,9 @@ The kit does not generate video and needs no key. Generation happens on the site
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://inematds.github.io/happywan/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-happywan/guia/en/**
 
-- [Guide](https://inematds.github.io/happywan/guia/en/) and [calculator in Portuguese](https://inematds.github.io/happywan/kit/)
+- [Guide](https://linnoff88-dev.github.io/arckhe-happywan/guia/en/) and [calculator in Portuguese](https://linnoff88-dev.github.io/arckhe-happywan/kit/)
 - [Research with sources and pricing](PESQUISA.md)
 - [Playbook](PLAYBOOK.en.md), [six prompts](exemplos/PROMPTS.md), and [evaluation sheet](exemplos/avaliacao.csv)
 
@@ -33,7 +33,7 @@ Full guide (landing + step by step): **https://inematds.github.io/happywan/guia/
 ## Technical setup
 
 ```sh
-git clone https://github.com/inematds/happywan.git
+git clone https://github.com/linnoff88-dev/arckhe-happywan.git
 cd happywan
 python3 -m http.server 8000 --bind 127.0.0.1
 ```

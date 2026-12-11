@@ -13,7 +13,7 @@ Prompt → your own references → short test → review → final clip or revis
 Use Python 3 and a modern browser. The kit and evaluation sheet work locally without an account. Generating a clip requires access to your chosen provider. See [PESQUISA.md](PESQUISA.md) for pricing.
 
 ```sh
-git clone https://github.com/inematds/happywan.git
+git clone https://github.com/linnoff88-dev/arckhe-happywan.git
 cd happywan
 python3 -m http.server 8000 --bind 127.0.0.1
 ```

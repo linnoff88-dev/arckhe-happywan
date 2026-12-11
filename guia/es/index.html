@@ -5,17 +5,18 @@
 -->
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HappyWan — Video con IA gastando poco: mira el costo de lo útil</title>
-<meta name="description" content="Kit gratis de INEMA. Cada intento con un generador de video cuesta, y no todos salen bien. Mira clips publicados de HappyWan, usa seis instrucciones listas para copiar y calcula el costo de la escena que aprovechas.">
+<meta name="description" content="Kit gratis de ARCKHÉ AI. Cada intento con un generador de video cuesta, y no todos salen bien. Mira clips publicados de HappyWan, usa seis instrucciones listas para copiar y calcula el costo de la escena que aprovechas.">
 <meta property="og:title" content="HappyWan — video con IA gastando poco">
-<meta property="og:description" content="Pagas cada video malo. Mira el costo de lo útil. Kit gratis en inema.club, directo en internet.">
-<meta property="og:image" content="https://inematds.github.io/happywan/guia/assets/banner-es.jpg">
-<link rel="canonical" href="https://inematds.github.io/happywan/guia/es/">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/happywan/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/happywan/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/happywan/guia/es/">
+<meta property="og:description" content="Pagas cada video malo. Mira el costo de lo útil. Kit gratis en arckhe, directo en internet.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-happywan/guia/assets/banner-es.jpg">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-happywan/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-happywan/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-happywan/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-happywan/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -23,18 +24,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -45,7 +46,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -59,7 +60,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -72,11 +73,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -199,7 +200,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   /* clipes e custos (HappyWan) */
@@ -248,9 +249,7 @@
   <span class="marca">
     <a class="logo" href="#top">🎬 HappyWan</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-happywan" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones">
     <a href="#clipes">Clips</a><a href="#custos">Costos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a>
@@ -400,7 +399,7 @@
     </tbody>
   </table>
   </div>
-  <p class="fonte">Los impuestos, el plan, el tipo de cambio y los intentos descartados cambian el total. Para preparar el kit no se pagó por generar videos. Consulta las fuentes en la <a href="https://github.com/inematds/happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">investigación de precios (en portugués)</a>.</p>
+  <p class="fonte">Los impuestos, el plan, el tipo de cambio y los intentos descartados cambian el total. Para preparar el kit no se pagó por generar videos. Consulta las fuentes en la <a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">investigación de precios (en portugués)</a>.</p>
   <div class="cta" style="margin-top:22px"><a class="btn" href="../../kit/">Calcular el costo por escena</a></div>
 </div></section>
 
@@ -502,7 +501,7 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/happywan (el README, la investigación PESQUISA.md y las seis instrucciones de exemplos/PROMPTS.md). Explícame en español sencillo qué es HappyWan, cuánto cuesta y qué debo revisar en los videos que genera. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, abre la calculadora del kit en mi navegador, ayúdame a elegir una de las seis instrucciones para mi caso y calcula cuánto cuestan el primer intento y la escena aprobada en el sitio que yo use. Después de que genere el video de prueba, ayúdame a llenar la ficha de evaluación y a comparar el resultado con el de otro modelo usando las mismas instrucciones.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-happywan (el README, la investigación PESQUISA.md y las seis instrucciones de exemplos/PROMPTS.md). Explícame en español sencillo qué es HappyWan, cuánto cuesta y qué debo revisar en los videos que genera. No instales ni cambies nada hasta que te diga que sí. Cuando te diga que sí, abre la calculadora del kit en mi navegador, ayúdame a elegir una de las seis instrucciones para mi caso y calcula cuánto cuestan el primer intento y la escena aprobada en el sitio que yo use. Después de que genere el video de prueba, ayúdame a llenar la ficha de evaluación y a comparar el resultado con el de otro modelo usando las mismas instrucciones.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="teste">
@@ -511,8 +510,8 @@
   </div>
   <div class="cartoes3">
     <div class="bloco"><h3>¿Solo quieres usarlo, sin instalar nada?</h3><p class="mut">La <a href="../../kit/">calculadora de costo por escena</a> (en portugués) se abre directamente en el navegador (verificada el 09/12/2026). Todo lo que escribes se queda en tu computadora.</p></div>
-    <div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El kit viene en páginas y una hoja de cálculo, sin instalador. Todo está en el repositorio <a href="https://github.com/inematds/happywan" target="_blank" rel="noopener">github.com/inematds/happywan</a>.</p></div>
-    <div class="bloco"><h3>¿Buscas los detalles técnicos?</h3><p class="mut">Los comandos y las pruebas están en el <a href="https://github.com/inematds/happywan/blob/main/README.es.md#instalaci%C3%B3n-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/inematds/happywan/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+    <div class="bloco"><h3>¿Dónde lo descargas?</h3><p class="mut">El kit viene en páginas y una hoja de cálculo, sin instalador. Todo está en el repositorio <a href="https://github.com/linnoff88-dev/arckhe-happywan" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-happywan</a>.</p></div>
+    <div class="bloco"><h3>¿Buscas los detalles técnicos?</h3><p class="mut">Los comandos y las pruebas están en el <a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/README.es.md#instalaci%C3%B3n-t%C3%A9cnica" target="_blank" rel="noopener">README</a>. Para armarlo desde cero, consulta el <a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">playbook</a>.</p></div>
   </div>
 </div></div></section>
 
@@ -534,7 +533,7 @@
     <div class="numero"><b>US$ 1,00</b><span>costó el primer intento de 10 s en 720p en la prueba de AI/ML API, frente a US$ 1,57 (Kling 4.0) y US$ 2,09 (Seedance 2.5).</span></div>
     <div class="numero"><b>8 de 8</b><span>casos de cálculo de costos verificados en la prueba del kit el 09/12/2026.</span></div>
   </div>
-  <p class="sub" style="font-size:.93rem">Fuentes: <a href="https://www.datacamp.com/blog/happy-wan" target="_blank" rel="noopener">DataCamp</a>, <a href="https://renoise.ai/blog/happywan-benchmark" target="_blank" rel="noopener">Renoise</a> y <a href="https://aimlapi.com/blog/happy-wan-vs-seedance-2-5-vs-kling-4-0" target="_blank" rel="noopener">AI/ML API</a> (en inglés). Todas las fuentes y los límites de cada cifra están en la <a href="https://github.com/inematds/happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">investigación (en portugués)</a>.</p>
+  <p class="sub" style="font-size:.93rem">Fuentes: <a href="https://www.datacamp.com/blog/happy-wan" target="_blank" rel="noopener">DataCamp</a>, <a href="https://renoise.ai/blog/happywan-benchmark" target="_blank" rel="noopener">Renoise</a> y <a href="https://aimlapi.com/blog/happy-wan-vs-seedance-2-5-vs-kling-4-0" target="_blank" rel="noopener">AI/ML API</a> (en inglés). Todas las fuentes y los límites de cada cifra están en la <a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">investigación (en portugués)</a>.</p>
 </div></section>
 
 <!-- ========== PREGUNTAS ========== -->
@@ -554,18 +553,18 @@
 <!-- ========== CIERRE ========== -->
 <section class="fecho"><div class="wrap">
   <h2>¿Cuánto has pagado por videos con IA que terminaron en la basura?</h2>
-  <p>El kit HappyWan es gratis en <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, directo en internet.</p>
+  <p>El kit HappyWan es gratis en <a href="https://linnoff88-dev.github.io/arckhe-happywan" target="_blank" rel="noopener">arckhe</a>, directo en internet.</p>
   <div class="cta"><a class="btn" href="../../kit/">Calcular el costo por escena</a></div>
-  <p class="tresv"><a href="https://github.com/inematds/happywan/blob/main/exemplos/PROMPTS.md" target="_blank" rel="noopener">Las seis instrucciones (en portugués)</a><a href="https://github.com/inematds/happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">Investigación con fuentes (en portugués)</a><a href="https://github.com/inematds/happywan/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Armar desde cero (playbook)</a><a href="https://github.com/inematds/happywan" target="_blank" rel="noopener">El kit en GitHub</a></p>
+  <p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/exemplos/PROMPTS.md" target="_blank" rel="noopener">Las seis instrucciones (en portugués)</a><a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/PESQUISA.md" target="_blank" rel="noopener">Investigación con fuentes (en portugués)</a><a href="https://github.com/linnoff88-dev/arckhe-happywan/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Armar desde cero (playbook)</a><a href="https://github.com/linnoff88-dev/arckhe-happywan" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>HappyWan · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/happywan" target="_blank" rel="noopener">GitHub</a>
+    <span>HappyWan · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-happywan" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-happywan" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

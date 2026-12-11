@@ -1,6 +1,6 @@
 # Prompts HappyWan para copiar e adaptar
 
-São roteiros autorais do INEMA. A publicação das saídas de terceiros está referenciada na pesquisa. Os prompts abaixo não carregam mídias nem fazem chamadas.
+São roteiros autorais do ARCKHÉ AI. A publicação das saídas de terceiros está referenciada na pesquisa. Os prompts abaixo não carregam mídias nem fazem chamadas.
 
 ## 1. Texto para vídeo · teste de objeto (6 s)
 
